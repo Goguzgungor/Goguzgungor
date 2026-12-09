@@ -7,7 +7,7 @@
 
 ### Merged upstream
 
-- [rbg](https://github.com/sgl-project/rbg/pulls?q=is%3Apr+author%3AGoguzgungor): the admission webhook rejects role workload types no controller supports and warns before a role's instance pattern switch deletes all its RoleInstances (keeping the warning within the API server's limit for any role name), RoleBasedGroupSet children keep their discovery mode on upgrade, the controller manager drains webhooks before shutdown, the chart tests no longer break on helm 3's kubeconfig warning, a RoleBasedGroupSet repairs a child that lost an identity label in place instead of retrying its create forever or rebuilding a serving group, and rebuilds its current revision when that is deleted instead of failing every reconcile, and the Prometheus integration documents the RBAC released controllers need to serve their metrics
+- [rbg](https://github.com/sgl-project/rbg/pulls?q=is%3Apr+author%3AGoguzgungor): the admission webhook rejects role workload types no controller supports and warns before a role's instance pattern switch deletes all its RoleInstances (keeping the warning within the API server's limit for any role name), RoleBasedGroupSet children keep their discovery mode on upgrade, the controller manager drains webhooks before shutdown, the chart tests no longer break on helm 3's kubeconfig warning, a RoleBasedGroupSet repairs a child that lost an identity label in place instead of retrying its create forever or rebuilding a serving group, and rebuilds its current revision when that is deleted instead of failing every reconcile, and the Prometheus integration documents the RBAC released controllers need to serve their metrics, with a Grafana dashboard row for the controller's Pod cache metrics
 - [aibrix](https://github.com/vllm-project/aibrix/pulls?q=is%3Apr+author%3AGoguzgungor): the Helm chart's ServiceMonitor scrapes the controller manager's metrics
 - [kubeai](https://github.com/kubeai-project/kubeai/pulls?q=is%3Apr+author%3AGoguzgungor): the Helm chart creates the model service account in every watched namespace
 - [llm-d](https://github.com/llm-d/llm-d/pulls?q=is%3Apr+author%3AGoguzgungor): the multimodal serving guide scrapes Encode pods in E/PD and E/P/D
@@ -15,4 +15,4 @@
 - [lws](https://github.com/kubernetes-sigs/lws/pulls?q=is%3Apr+author%3AGoguzgungor), [kaito](https://github.com/kaito-project/kaito/pulls?q=is%3Apr+author%3AGoguzgungor): controller deployment hardening
 - [TinyTroupe](https://github.com/microsoft/TinyTroupe/pulls?q=is%3Apr+author%3AGoguzgungor): multi-agent example
 
-<!-- last updated: 2026-12-08 -->
+<!-- last updated: 2026-12-09 -->
